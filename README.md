@@ -2,6 +2,15 @@
 
 > CLI to evaluate which AI models can run on your local hardware.
 
+---
+
+**Project status: Under active development. This project is intended for learning purposes only.**
+
+- Inspired by [canIrun.ia](https://canirun.ia)
+- Currently, only a curated set of models is available. We are actively exploring methods to fetch more models from HuggingFace Hub and other sources.
+
+---
+
 ## Install
 
 ### Via Homebrew (recommended)
@@ -78,4 +87,3 @@ npm test        # Run vitest
 ## License
 
 MIT
-# canirun
