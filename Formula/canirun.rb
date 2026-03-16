@@ -2,7 +2,7 @@ class Canirun < Formula
   desc "CLI to evaluate AI model compatibility on local hardware"
   homepage "https://github.com/estephanobrusa/canirun"
   url "https://github.com/estephanobrusa/canirun/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "REPLACE_WITH_ACTUAL_SHA256_AFTER_RELEASE"
+  sha256 "9f1c013b7161e2267a8439e6be0a0cf328a1b7b4a092825c37092974934ad423"
   license "MIT"
 
   depends_on "node"
